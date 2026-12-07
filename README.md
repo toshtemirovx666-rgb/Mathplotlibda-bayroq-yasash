@@ -1,0 +1,1 @@
+# Mathplotlibda-bayroq-yasash
